@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		33C341CC2E7C6FFB00D4429C /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 33C341CB2E7C6FFB00D4429C /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		33C341AE2E7C6DE900D4429C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				33C341CC2E7C6FFB00D4429C /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = AIFashionStylist;
 			packageProductDependencies = (
+				33C341CB2E7C6FFB00D4429C /* Supabase */,
 			);
 			productName = AIFashionStylist;
 			productReference = 33C341A02E7C6DE600D4429C /* AIFashionStylist.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 33C341972E7C6DE600D4429C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				33C341CA2E7C6FFB00D4429C /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 33C341A12E7C6DE600D4429C /* Products */;
 			projectDirPath = "";
@@ -558,6 +567,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		33C341CA2E7C6FFB00D4429C /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		33C341CB2E7C6FFB00D4429C /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 33C341CA2E7C6FFB00D4429C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 33C341982E7C6DE600D4429C /* Project object */;
 }
